@@ -1,0 +1,36 @@
+name: Update Public Job Alerts Feed
+
+on:
+  schedule:
+    # Runs automatically every 4 hours (24x7, even when PC is OFF)
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Scan govt recruitment sites & update alerts.json
+        run: node fetch-jobs.js
+
+      - name: Commit updated feed if changed
+        run: |
+          git config user.name "jodhana-job-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add alerts.json sources.json
+          git diff --cached --quiet || (git commit -m "Update recruitment alerts $(date -u +%Y-%m-%dT%H:%MZ)" && git push)

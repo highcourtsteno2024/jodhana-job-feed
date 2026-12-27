@@ -1,4 +1,125 @@
 {
-  "updatedAt": null,
-  "alerts": []
+  "updatedAt": "2026-12-27T14:23:20.189Z",
+  "alerts": [
+    {
+      "id": "alt_6d52d81055859c2baa40",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-jrf-research-recruitment-2026-3094413",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_d3ccebca80e0a4355d24",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/shri-hublal-adarsh-sanskrit-mahavidyalaya-teacher-recruitment-2026-3094411",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_1935d8feacdccc4d615e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "APCRDA Recruitment 2026 – Apply Online for 10 Principal Planner, Senior Planner and More Posts",
+      "url": "https://www.freejobalert.com/articles/apcrda-recruitment-2026-principal-planner-senior-planner-3094409",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_5901bcdfeb57d68ba3c9",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JTET Answer Key 2026 Out - Download Jharkhand TET Paper 1 and 2 PDF",
+      "url": "https://www.freejobalert.com/articles/jtet-answer-key-2026-3093515",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_f2cb0d7ec2ac433cc690",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out – Download CBT 1 E Hall Ticket at rrb.indianrailways.gov.in",
+      "url": "https://www.freejobalert.com/articles/rrb-ntpc-graduate-e-admit-card-2026-3092295",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_651cacb05a4a07af57eb",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RRB NTPC Admit Card 2026 Out - Download CBT 1 Hall Ticket",
+      "url": "https://www.freejobalert.com/articles/rrb-ntpc-admit-card-2026-3093320",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_49ffb7c0bbe00fdbc613",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RRB NTPC Undergraduate Admit Card 2026 - Download CBT 1 Hall Ticket from 29 December",
+      "url": "https://www.freejobalert.com/articles/rrb-ntpc-undergraduate-admit-card-2026-3093803",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_31d3089e591249c4cc9e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RRB NTPC UG City Intimation Slip 2026-27 Out - Check CBT 1 Exam City and Date Here",
+      "url": "https://www.freejobalert.com/articles/rrb-ntpc-ug-city-intimation-slip-2026-3093831",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_c5a0aa7babe191b9604b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "OSSSC CRE 2025 Skill Test Admit Card 2026 Out - Download RI, ARI, Amin Call Letter",
+      "url": "https://www.freejobalert.com/articles/osssc-cre-2025-skill-test-admit-card-2026-3092805",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_e69a6ed7910915864ca4",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Deshbandhu College Assistant Professor Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/deshbandhu-college-recruitment-2026-assistant-professor-guest-faculty-3094407",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_25bc2d391b39b01beeb0",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
+      "url": "https://www.freejobalert.com/articles/svims-recruitment-2026-assistant-professor-3094405",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_b56b301edde480218dfe",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MHC Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts",
+      "url": "https://www.freejobalert.com/articles/mhc-recruitment-2026-photocopier-operator-junior-transcriptor-3094403",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_16a7bac8202bd6a2d05a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BSNVPG College Assistant Professor Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/bsnvpg-college-recruitment-2026-assistant-professor-3094401",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_b7d24c3425741de12d4a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
+      "url": "https://www.freejobalert.com/articles/fdc-recruitment-2026-teacher-3094399",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    },
+    {
+      "id": "alt_ea798db99ee6713a5c32",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
+      "url": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397",
+      "detectedAt": "2026-12-27T14:23:20.189Z"
+    }
+  ]
 }

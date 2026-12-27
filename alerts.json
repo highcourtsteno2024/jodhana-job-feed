@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-27T14:23:20.189Z",
+  "updatedAt": "2026-12-27T20:17:05.316Z",
   "alerts": [
+    {
+      "id": "alt_e1a5511d74f69efa5248",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+      "url": "https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_5274ff08d4843cb6c33c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Fr. Agnel College of Arts & Commerce Lower Divisional Clerk Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_d4d3d345473fdd5559b1",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "QISCET Recruitment 2026 – Walkin for 4 Professor, Associate Professor and More Posts",
+      "url": "https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_f556a01dbc10c85d67a1",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts",
+      "url": "https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_eefe1ef078ea8fd71579",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_c805dadcd0f12f1422b0",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
+      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_cc495fdcd99e4aed0cb8",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SRTMUN Recruitment 2026 – Apply Online for 6 Dean, Assistant Professor and More Posts",
+      "url": "https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-assistant-professor-3094393",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_b20086b2c4699f20e19b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SRTMUN Dean Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_558626c781636b114399",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
+      "url": "https://www.freejobalert.com/articles/dfo-latehar-recruitment-2026-team-leader-rs-gis-expert-3094389",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_ecf343b7b83af32e8ca7",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MDSU Coach (Athletics) Recruitment 2026 – Apply Offline for 2 Posts",
+      "url": "https://www.freejobalert.com/articles/mdsu-coach-athletics-recruitment-2026-3094387",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_360965d153d5932040cd",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ESIC Junior Engineer Recruitment 2027 – Apply Offline for 4 Posts",
+      "url": "https://www.freejobalert.com/articles/esic-recruitment-2027-junior-engineer-je-3094385",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_ade44f4d666ef964287a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICSIL Private Secretary Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/icsil-private-secretary-recruitment-2026-3094384",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_ad76bf21265e4c9a099b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CUJ Assistant Professor (Education) Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/cuj-recruitment-2026-assistant-professor-contractual-3094383",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_441e2cfad1cff1eb55e2",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPESRB Skilled Worker Fitter Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2027-3094382",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
+    {
+      "id": "alt_01b760463d1da0539bb3",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPESRB Skilled Worker - Draughtsman Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-draughtsman-mechanical-recruitment-2026-3094381",
+      "detectedAt": "2026-12-27T20:17:05.316Z"
+    },
     {
       "id": "alt_6d52d81055859c2baa40",
       "sourceId": "src-fja",

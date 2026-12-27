@@ -1,0 +1,9 @@
+{
+  "name": "jodhana-job-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-secret 24x7 public govt recruitment feed for Jodhana Emitra & Accountancy",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "src-sarkari",
+    "name": "SarkariResult Latest Jobs",
+    "url": "https://www.sarkariresult.com/latestjob.php",
+    "category": "All India Feed",
+    "keywords": ["online form", "recruitment", "vacancy", "2026", "2027", "2028"],
+    "active": true
+  },
+  {
+    "id": "src-fja",
+    "name": "FreeJobAlert RSS Feed",
+    "url": "https://www.freejobalert.com/feed/",
+    "category": "RSS Feed",
+    "keywords": [],
+    "active": true
+  },
+  {
+    "id": "src-rpsc",
+    "name": "RPSC Rajasthan",
+    "url": "https://rpsc.rajasthan.gov.in/advertisements",
+    "category": "Rajasthan",
+    "keywords": ["recruitment", "advt", "advertisement", "exam", "post", "grade", "officer", "si", "ras"],
+    "active": true
+  },
+  {
+    "id": "src-rssb",
+    "name": "RSSB / RSMSSB Rajasthan",
+    "url": "https://rssb.rajasthan.gov.in/advertisements",
+    "category": "Rajasthan",
+    "keywords": ["recruitment", "advt", "advertisement", "ldc", "patwari", "constable", "clerk", "cet", "vdo"],
+    "active": true
+  },
+  {
+    "id": "src-ssc",
+    "name": "SSC India",
+    "url": "https://ssc.gov.in/",
+    "category": "Central",
+    "keywords": ["notice", "recruitment", "cgl", "chsl", "mts", "gd", "constable", "exam"],
+    "active": true
+  },
+  {
+    "id": "src-navy",
+    "name": "Join Indian Navy",
+    "url": "https://www.joinindiannavy.gov.in/",
+    "category": "Defence",
+    "keywords": ["ssc", "agniveer", "officer", "sailor", "executive", "entry", "recruitment"],
+    "active": true
+  },
+  {
+    "id": "src-army",
+    "name": "Join Indian Army",
+    "url": "https://joinindianarmy.nic.in/",
+    "category": "Defence",
+    "keywords": ["agniveer", "rally", "officer", "tes", "recruitment", "notification"],
+    "active": true
+  },
+  {
+    "id": "src-rajrec",
+    "name": "Rajasthan Recruitment Portal",
+    "url": "https://recruitment.rajasthan.gov.in/",
+    "category": "Rajasthan",
+    "keywords": ["apply", "recruitment", "post", "advt"],
+    "active": true
+  }
+]

@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-27T20:17:05.316Z",
+  "updatedAt": "2026-12-28T03:59:18.721Z",
   "alerts": [
+    {
+      "id": "alt_528134e1b3b082b16e0f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NITTTR Kolkata Office Assistant Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/nitttr-kolkata-recruitment-2026-office-assistant-3088941",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_262ab67ee43c481a9450",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NIT Warangal Senior Project Associate Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/nit-warangal-senior-project-associate-recruitment-2026-3089754",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_2fec039a830bbcc615a7",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NIPER Guwahati Director Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/niper-guwahati-director-recruitment-2026-3090005",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_bbc2881e30549722c871",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICAR-CRRI Young Professional-I (YP-I) Recruitment 2026 – Walk-in",
+      "url": "https://www.freejobalert.com/articles/icar-crri-young-professional-i-yp-i-recruitment-2026-3094427",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_524faf4f8b1dbbf64c62",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Tirupati Junior Research Fellow Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iit-tirupati-junior-research-fellow-jrf-recruitment-2026-3094425",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_94d667385334a00604af",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Manipur Police Recruitment 2026 - 2698 Constable, SI and Other Posts",
+      "url": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_eb93af3a6468a2d01615",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPESRB Assistant Manager (Finance) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/kpesrb-assistant-manager-finance-recruitment-2026-3094379",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_8e408d941ae6ff79618d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPESRB Deputy General Manager Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/kpesrb-deputy-general-manager-marketing-recruitment-2026-3094377",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_9d943eea0bf5dd7d2931",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPESRB Skilled Worker - Fitter Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2026-3094375",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_9a303572dacae8e2efda",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AFCAT 01/2027 Correction Window - Check Application Edit Link",
+      "url": "https://www.freejobalert.com/articles/afcat-01-2027-correction-window-10485",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_36dc4262f1da465a43a9",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MGU Course Mentor Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/mgu-course-mentor-online-mba-recruitment-2026-3094373",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_6eb83b04f8d4be43336d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JIPMER Recruitment 2026 – Apply Online for 12 Project Research Scientist, Project Technical Support and More Posts",
+      "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-research-scientist-3094372",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_bb9008e1bd5f27c48c17",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NDVSU Teaching Associate Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/ndvsu-teaching-associate-contractual-recruitment-2027-3094371",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_c65062eadd11f40c2037",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CUSB Group B and C Syllabus 2026 Out - Download Assistant, Junior Engineer (Electrical) & Other Posts PDF",
+      "url": "https://www.freejobalert.com/articles/cusb-group-b-and-c-assistant-junior-engineer-laboratory-assistant-syllabus-3094370",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
+    {
+      "id": "alt_80a5a06c96c52fab62e5",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "TMC Senior Resident (Anaesthesiology, Critical Care & Pain) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/tmc-senior-resident-anaesthesiology-critical-care-recruitment-2026-3094369",
+      "detectedAt": "2026-12-28T03:59:18.721Z"
+    },
     {
       "id": "alt_e1a5511d74f69efa5248",
       "sourceId": "src-fja",

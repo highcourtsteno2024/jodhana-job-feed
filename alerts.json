@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-28T12:52:37.635Z",
+  "updatedAt": "2026-12-29T00:22:36.345Z",
   "alerts": [
+    {
+      "id": "alt_9eb5cb857c0dcb7ba88e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/aiims-nagpur-bio-medical-engineer-recruitment-2026-3094710",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_c3bf48179d2c5d48711b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts",
+      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_b720e29d9edccdb24772",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 187 Constable Posts",
+      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-3094706",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_f359eeda6684d2bfab5a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 1111 Constable, Constable Posts",
+      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_71645df57f29927008f1",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/rims-associate-professor-orthopaedics-recruitment-2026-3094702",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_a28373106ccd703e0528",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KPSC Gazetted Probationer Group-A and Group-B Recruitment 2026 – Apply Online for 319 Posts",
+      "url": "https://www.freejobalert.com/articles/kpsc-gazetted-probationer-group-a-and-group-b-recruitment-2026-3094700",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_ec939e8c1f75d5d5a2d4",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ASBB Internship Position Recruitment 2026 – Apply Offline for 32 Posts",
+      "url": "https://www.freejobalert.com/articles/asbb-internship-position-biodiversity-recruitment-2026-3094698",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_a651121d3e05afb996b9",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iit-delhi-project-scientist-recruitment-2026-3094696",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_56465a29af795749dc89",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Delhi Research Associate (Centre for Applied Research in Electronics) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iit-delhi-research-associate-centre-for-applied-recruitment-2026-3094694",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_904900227a7fafab27a9",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "HBCH MPMMCC Varanasi Physician Assistant Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-physician-assistant-ab-pmjay-recruitment-2026-3094692",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_d4d06a982f17d6c4c92a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DME AP Registrar Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/dme-ap-registrar-recruitment-2026-3094690",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_b3d94fc946edae334101",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Salem District Social Worker Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/salem-district-social-worker-recruitment-2026-3094688",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_5a6924d69535edf4f943",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Bhubaneswar REP Recruitment 2026 – Apply Online for 6 MTS, Junior Engineer and More Posts",
+      "url": "https://www.freejobalert.com/articles/iit-bhubaneswar-rep-recruitment-2026-mts-junior-engineer-3094686",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_c1ea263cf4572291022a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
+      "url": "https://www.freejobalert.com/articles/ilbs-recruitment-2026-lab-technician-nurse-3094684",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
+    {
+      "id": "alt_a6fe3429c27d00b15963",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
+      "url": "https://www.freejobalert.com/articles/ntr-district-health-society-asha-recruitment-2026-3094682",
+      "detectedAt": "2026-12-29T00:22:36.345Z"
+    },
     {
       "id": "alt_177256f2d91040e2fe9a",
       "sourceId": "src-fja",

@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2026-12-29T11:52:24.673Z",
+  "updatedAt": "2026-12-29T19:26:15.808Z",
   "alerts": [
+    {
+      "id": "alt_5c672739761c390eafba",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Bihar BPSC Assistant Education Development Officer AEDO Online Form 2026 | Last Date : 30/12/2026",
+      "url": "https://www.sarkariresult.com/2026/bpsc-aedo-16-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_3f3db2d192730836a11a",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "CGPSC State Service Exam SSE Online Form 2027|Last Date:02/02/2027",
+      "url": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_f55a1ac9d85810d82677",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "DGE NCS Young Professional Online Form 2027| Last Date:25/01/2027",
+      "url": "https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_79737e061a7148739ed0",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "IOCL Gujarat Refinery Apprentice Online Form 2027 |Last Date:11/01/2027",
+      "url": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_e410122e8f667271de6f",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Madras High Court Various Post Online Form 2027|Last Date:27/01/2027",
+      "url": "https://www.sarkariresult.com/2027/madras-hc-various-post-dec/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_a546e03fafe0b2e0590c",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UP Special Educator Various Districts Post Online Form 2026 | Last Date : 31/12/2026",
+      "url": "https://www.sarkariresult.com/2026/up-special-educator-dec26/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_4cb6cae97ec7706bfbef",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UP Special Educator Various District Post Online Form 2026 | Last Date : 01/01/2027",
+      "url": "https://www.sarkariresult.com/2026/up-special-educator-sep26/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_12c507c73e038308df6f",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UP Firozabad ECCE Educator Online Form 2026 | Last Date : 01/01/2027",
+      "url": "https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_aa6149cf2c747b8074ba",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Railway RRB Group D CEN 10/2026 Online Form 2027 | Last Date : 03/02/2027",
+      "url": "https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_c5303f1e135720d6a743",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "LIC HFL Junior Assistant Online Form 2027 | Last Date : 10/01/2027",
+      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_855dd029fd1804c56376",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Indian Airforce AFCAT 01/2027 Edit / Correction Form | Last Date : 27/12/2026",
+      "url": "https://www.sarkariresult.com/2026/airforce-afcat-01-2027/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_31e787b053c8da228964",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "MPPSC Pre 2027 Online Form | Last Date : 08/01/2027",
+      "url": "https://www.sarkariresult.com/2027/mppsc-pre-15-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_6dbb9227faab72eb61a3",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "MPPSC State Forest Service SFS Online Form 2027 | Last Date:08/01/2027",
+      "url": "https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_88913e929d54d057982a",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UPSRTC Bus Conductor Online Form 2027 | Last Date : 08/01/2027",
+      "url": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_76ae0565526a2bc2a4fc",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "IIM Sambalpur Various Post Online Form 2026 | Last Date : 11/01/2027",
+      "url": "https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_1802e08888061679c9fe",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
+      "url": "https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_826758040dbf1f5c9584",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_0c2c911c7b41298b8d57",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/kvk-kumher-technology-agent-recruitment-2026-3095033",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_86a3c8dd80446eef2898",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/tmc-project-technical-support-ii-recruitment-2026-3095031",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_e4c75ca6a172f9a8f83b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 78 Junior Executive, Junior Accounts Officer and More Posts",
+      "url": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_d0fe366c43fc91fe0f53",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Kudumbashree Alappuzha Service Provider Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/kudumbashree-alappuzha-service-provider-recruitment-2026-3095027",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_be94780c07954dda0703",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "TMH IT Technical Engineer Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_da3c7f5aece37eeb3748",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ILBS Project Technical Support III (Molecular and Cellular Medicine) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/ilbs-project-technical-support-iii-recruitment-2026-3095023",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_72ef642d9d3e7255412f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ARTPPG State Information Commissioner Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/artppg-state-information-commissioner-recruitment-2026-3095021",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_b44509d550bcdac1fc0c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Nagaland University Project Associate I Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/nagaland-university-project-associate-i-pa-i-recruitment-2026-3095019",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_b3de9cc0d4c7e6b7d8a2",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIIT Kota Medical Officer Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/iiit-kota-medical-officer-on-contract-recruitment-2026-3095017",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_d8464f484d1648b9e028",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support and Dietician Posts",
+      "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-and-dietician-3095015",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_ae78aa49048cb0b64f41",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SJHIFM District Field Associates Recruitment 2026 – Apply Online for 23 Posts",
+      "url": "https://www.freejobalert.com/articles/sjhifm-district-field-associates-recruitment-2026-3095013",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_de6bf3b07ea0dec6deab",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SJHIFM Recruitment 2026 – Apply Online for 26 Interns, Research Assistant and More Posts",
+      "url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2026-interns-research-assistant-3095011",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
+    {
+      "id": "alt_8fbcacc4b30c00fb0834",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IISER Bhopal Institute Post-Doctoral Fellow (Electrical Engineering and Computer Science) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009",
+      "detectedAt": "2026-12-29T19:26:15.808Z"
+    },
     {
       "id": "alt_78c3d1e637492698448b",
       "sourceId": "src-fja",
@@ -719,14 +959,6 @@
       "sourceName": "FreeJobAlert RSS Feed",
       "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "url": "https://www.freejobalert.com/articles/fdc-recruitment-2026-teacher-3094399",
-      "detectedAt": "2026-12-27T14:23:20.189Z"
-    },
-    {
-      "id": "alt_ea798db99ee6713a5c32",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
-      "url": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2026-project-nurse-ii-3094397",
       "detectedAt": "2026-12-27T14:23:20.189Z"
     }
   ]

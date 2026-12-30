@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-30T01:02:09.888Z",
+  "updatedAt": "2026-12-30T11:27:34.849Z",
   "alerts": [
+    {
+      "id": "alt_fb0c2806afca115951fe",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIT Guwahati Project Technician (Electronics and Electrical Engineering) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iit-guwahati-project-technician-electronics-recruitment-2026-3095231",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_5d82a95210afeb8dce51",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Jadavpur University Project Associate II Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/jadavpur-university-project-associate-ii-recruitment-2026-3095229",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_bf85714e83d9ec5d1eed",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Punjabi University M.Sc. Mathematics (A.M.C) & Food and Nutrition Sem-II Result 2026 Out - Check Online @ results.pupexamination.ac.in",
+      "url": "https://www.freejobalert.com/articles/pup-m-sc-sem-ii-result-2026-3095227",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_8f0a9336edc1f885f218",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "University of Mumbai B.A/M.A Five Year Integrated Course (Pali) Sem-IX Revised CBCS Result 2026 Out - Check Online @ mumresults.in",
+      "url": "https://www.freejobalert.com/articles/mu-ba-ma-pali-sem-ix-result-2026-3095226",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_9a6db5c34632691d3f87",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CBPBU Supplementary Ph.D. Course Work Admit Card 2026 Out",
+      "url": "https://www.freejobalert.com/articles/cbpbu-supplementary-ph-d-course-work-admit-card-2026-3095225",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_3fc852f2e7084b533e6d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Purulia CMOH DV Schedule 2026 Out - Download Pharmacist (RBSK) & Pharmacist (NUHM) List PDF",
+      "url": "https://www.freejobalert.com/articles/purulia-cmoh-pharmacist-dv-schedule-2026-3095224",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_e999247ece25ea8b19c6",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "VNSGU Non Teaching Result 2026 Out - Download Assistant Librarian, Technical Assistant & Other Posts PDF",
+      "url": "https://www.freejobalert.com/articles/vnsgu-non-teaching-assistant-librarian-result-2026-3095223",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_3a43b33ec35ef034ee26",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "GPSC District Malaria Officer Interview Schedule 2026 Out - Download Phase 1 Programme PDF",
+      "url": "https://www.freejobalert.com/articles/gpsc-district-malaria-officer-interview-schedule-2026-3095222",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_334d99d5c734b15dbf55",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Sukma NHM CHO Final Merit List 2026 Out - Download Community Health Officer, Nursing Officer & Other Posts PDF",
+      "url": "https://www.freejobalert.com/articles/sukma-nhm-nursing-officer-final-merit-list-2026-3095221",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_e2569c1d143032bff05d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "TN DMA Sanitary Inspector Revised Counselling Schedule 2026 Out - Download Corrigendum PDF",
+      "url": "https://www.freejobalert.com/articles/tn-dma-sanitary-inspector-revised-counselling-schedule-2026-3095220",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_1657f2d69ef0a9cb51dd",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SSC WR Junior Chemist Eligible List 2026 Out - Download Provisionally Eligible & Final Rejection List PDF",
+      "url": "https://www.freejobalert.com/articles/ssc-wr-junior-chemist-eligible-list-2026-3095219",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_a2e912a6c12afbcd5b11",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF",
+      "url": "https://www.freejobalert.com/articles/kea-rto-motor-vehicle-inspector-syllabus-3095218",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_287d205ae540ca9229a2",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CGPSC State Service Exam Interview Schedule 2026 Out - Download DV & Interview Date PDF",
+      "url": "https://www.freejobalert.com/articles/cgpsc-state-service-exam-interview-schedule-2026-3095217",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_29ee4db5de8aa4e7794e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "UPBDMFR Economics and Statistics Officer Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/upbdmfr-economics-and-statistics-officer-recruitment-2026-3095216",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
+    {
+      "id": "alt_2b669312c749cbe67021",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BMC Recruitment 2026 – Apply Offline for 2 Registrar, House Officer Posts",
+      "url": "https://www.freejobalert.com/articles/bmc-recruitment-2026-registrar-house-officer-3095214",
+      "detectedAt": "2026-12-30T11:27:34.849Z"
+    },
     {
       "id": "alt_7dbdc7e988b03f6a56d2",
       "sourceId": "src-fja",
@@ -840,126 +960,6 @@
       "title": "CUSB Group B and C Syllabus 2026 Out - Download Assistant, Junior Engineer (Electrical) & Other Posts PDF",
       "url": "https://www.freejobalert.com/articles/cusb-group-b-and-c-assistant-junior-engineer-laboratory-assistant-syllabus-3094370",
       "detectedAt": "2026-12-28T03:59:18.721Z"
-    },
-    {
-      "id": "alt_80a5a06c96c52fab62e5",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "TMC Senior Resident (Anaesthesiology, Critical Care & Pain) Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/tmc-senior-resident-anaesthesiology-critical-care-recruitment-2026-3094369",
-      "detectedAt": "2026-12-28T03:59:18.721Z"
-    },
-    {
-      "id": "alt_e1a5511d74f69efa5248",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
-      "url": "https://www.freejobalert.com/articles/punjab-and-haryana-high-court-additional-district-recruitment-2026-3094423",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_5274ff08d4843cb6c33c",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Fr. Agnel College of Arts & Commerce Lower Divisional Clerk Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/fr-agnel-college-of-arts-commerce-lower-divisional-recruitment-2026-3094421",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_d4d3d345473fdd5559b1",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "QISCET Recruitment 2026 – Walkin for 4 Professor, Associate Professor and More Posts",
-      "url": "https://www.freejobalert.com/articles/qiscet-recruitment-2026-professor-associate-professor-3094419",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_f556a01dbc10c85d67a1",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts",
-      "url": "https://www.freejobalert.com/articles/ludhiana-district-court-recruitment-2026-peon-process-server-3094417",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_eefe1ef078ea8fd71579",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/district-and-sessions-judge-ludhiana-process-server-recruitment-2026-3094415",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_c805dadcd0f12f1422b0",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
-      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-sub-inspector-sub-inspector-telecommunication-3094395",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_cc495fdcd99e4aed0cb8",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SRTMUN Recruitment 2026 – Apply Online for 6 Dean, Assistant Professor and More Posts",
-      "url": "https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-assistant-professor-3094393",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_b20086b2c4699f20e19b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SRTMUN Dean Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/srtmun-recruitment-2026-dean-3094391",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_558626c781636b114399",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
-      "url": "https://www.freejobalert.com/articles/dfo-latehar-recruitment-2026-team-leader-rs-gis-expert-3094389",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_ecf343b7b83af32e8ca7",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MDSU Coach (Athletics) Recruitment 2026 – Apply Offline for 2 Posts",
-      "url": "https://www.freejobalert.com/articles/mdsu-coach-athletics-recruitment-2026-3094387",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_360965d153d5932040cd",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ESIC Junior Engineer Recruitment 2027 – Apply Offline for 4 Posts",
-      "url": "https://www.freejobalert.com/articles/esic-recruitment-2027-junior-engineer-je-3094385",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_ade44f4d666ef964287a",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ICSIL Private Secretary Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/icsil-private-secretary-recruitment-2026-3094384",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_ad76bf21265e4c9a099b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CUJ Assistant Professor (Education) Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/cuj-recruitment-2026-assistant-professor-contractual-3094383",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
-    },
-    {
-      "id": "alt_441e2cfad1cff1eb55e2",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KPESRB Skilled Worker Fitter Recruitment 2027 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/kpesrb-skilled-worker-fitter-recruitment-2027-3094382",
-      "detectedAt": "2026-12-27T20:17:05.316Z"
     }
   ]
 }

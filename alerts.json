@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-31T11:47:01.544Z",
+  "updatedAt": "2026-12-31T19:17:24.235Z",
   "alerts": [
+    {
+      "id": "alt_811441d79fd90d560597",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BMC Part-time Dentist Recruitment 2026 – Apply Offline for 10 Posts",
+      "url": "https://www.freejobalert.com/articles/bmc-part-time-dentist-recruitment-2026-3095727",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_1b3591272f58189b0899",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "OPSC Recruitment 2026 – Apply Online for 187 Odisha Administrative Service, Odisha Police Service and More Posts",
+      "url": "https://www.freejobalert.com/articles/opsc-recruitment-2026-odisha-administrative-service-3095725",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_1275ee3bb52f5aee1c52",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
+      "url": "https://www.freejobalert.com/articles/wbpsc-sub-inspector-of-schools-recruitment-2026-3095723",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_d88b9883762c28104f0c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NSUT Junior Research Fellow Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/nsut-junior-research-fellow-jrf-recruitment-2026-3095721",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_ede35128d52b30e7ce3b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CMO Auraiya Recruitment 2026 – Apply Offline for 8 MBBS Doctor Posts",
+      "url": "https://www.freejobalert.com/articles/cmo-auraiya-recruitment-2026-mbbs-doctor-3095719",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_e1ac11f1dd8046aa8ed8",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CRC Kozhikode Recruitment 2026 – Walkin for 7 Project Manager, Physiotherapist and More Posts",
+      "url": "https://www.freejobalert.com/articles/crc-kozhikode-recruitment-2026-project-manager-physiotherapist-3095717",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_fd77aef120a30d386afc",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "UKSSSC Recruitment 2026 – Apply Online for 297 Instructor Electrician, Instructor and More Posts",
+      "url": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-instructor-electrician-3095715",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_683ed911b5cf7acb1f58",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/cuh-project-associate-recruitment-2026-3095713",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_516c24d1552db3210255",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BCKV Young Professional I (Agronomy) Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/bckv-young-professional-i-yp-i-recruitment-2026-3095711",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_59dc3a55f9a6a0038c03",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Kannur University Lady Hostel Matron Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/kannur-university-lady-hostel-matron-recruitment-2026-3095598",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_04610d683ded6c016914",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
+      "url": "https://www.freejobalert.com/articles/csir-iiim-recruitment-2026-project-associate-3095709",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_4d958cbb364593792a86",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CRIS Assistant Manager Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/cris-assistant-manager-recruitment-2026-3095707",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_cf8aa898f7c61f6b9174",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RGNAU Recruitment 2026 – Apply Online for 14 Deputy Registrar, Assistant Registrar and More Posts",
+      "url": "https://www.freejobalert.com/articles/rgnau-recruitment-2026-deputy-registrar-assistant-registrar-3095705",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_8ffe5e26c5efd1e240a6",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "HBCH MPMMCC Varanasi Genetic Counsellor Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/hbch-mpmmcc-varanasi-genetic-counsellor-recruitment-2026-3095703",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_723309384896af86c54a",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RGNAU Recruitment 2026 – Apply Online for 32 UDC, Programmer and More Posts",
+      "url": "https://www.freejobalert.com/articles/rgnau-recruitment-2026-udc-programmer-3095701",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
+    {
+      "id": "alt_656a90c800a1ade77167",
+      "sourceId": "src-rajrec",
+      "sourceName": "Rajasthan Recruitment Portal",
+      "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
+      "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
+      "detectedAt": "2026-12-31T19:17:24.235Z"
+    },
     {
       "id": "alt_5a290cab8abec7234fb3",
       "sourceId": "src-fja",
@@ -832,134 +960,6 @@
       "title": "SJHIFM Recruitment 2026 – Apply Online for 26 Interns, Research Assistant and More Posts",
       "url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2026-interns-research-assistant-3095011",
       "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_8fbcacc4b30c00fb0834",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IISER Bhopal Institute Post-Doctoral Fellow (Electrical Engineering and Computer Science) Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_78c3d1e637492698448b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "JKSSB Exam Date 2026 Postponed - Check Constable (Photographer) & Constable (Telecommunication) Notice",
-      "url": "https://www.freejobalert.com/articles/jkssb-constable-exam-date-2026-postponed-3094896",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_accee0ebe5d6568a4362",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Kerala High Court Carpenter Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/kerala-high-court-carpenter-recruitment-2026-3093544",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_c32d488c0eaae23a9e06",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Kashmir University Associate Professor Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/kashmir-university-associate-professor-recruitment-2026-3081306",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_f2128fd3822522baac16",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "PRC Faculty Recruitment 2026 – Apply Online for 2 Associate Professor, Assistant Professor Posts",
-      "url": "https://www.freejobalert.com/articles/prc-recruitment-2026-associate-professor-assistant-professor-3082650",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_01d44fd2b13f08928c01",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MSSIDC Recruitment 2026 – Apply Online for 32 Trainee, Trainer and More Posts",
-      "url": "https://www.freejobalert.com/articles/mssidc-recruitment-2026-trainee-trainer-3094895",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_4ee1195a993ba656f35c",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "GSSSB Final Answer Key 2026 Out - Check Answer Key for Agriculture Overseer, Occupational Therapist and AAE Electrical Posts",
-      "url": "https://www.freejobalert.com/articles/gsssb-aae-final-answer-key-2026-3094893",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_709b03ce4f6d5f123406",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IGIMS Senior Resident (Gynecological Oncology) Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/igims-senior-resident-gynecological-oncology-recruitment-2026-3094892",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_908a0a17fbb2985c12f1",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CCI Consultant (Marketing) Recruitment 2026 – Walk-in",
-      "url": "https://www.freejobalert.com/articles/cci-consultant-marketing-recruitment-2026-3094890",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_6d1fccc5e451d152f672",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "AIIMS Nagpur (Anaesthesiology) Recruitment 2026 – Apply Online for 2 Project Nurse, Project Technical Support Posts",
-      "url": "https://www.freejobalert.com/articles/aiims-nagpur-recruitment-2026-project-nurse-and-project-technical-3094888",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_0b8fed4f916611744a4d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "RITES Recruitment 2026 – Apply Online for 3 Individual Consultant and Used Water Expert Posts",
-      "url": "https://www.freejobalert.com/articles/rites-recruitment-2026-individual-consultant-and-used-water-expert-3094886",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_c6d1d6033f360e76c868",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "LSSSSB Matriculation Level Recruitment 2026-27 – Apply Online for 120 Tailoring Assistant, Hosiery Assistant and More Posts",
-      "url": "https://www.freejobalert.com/articles/lssssb-matriculation-level-recruitment-2026-3094884",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_252d893bdd1df63606bb",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "YISU Registrar Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/yisu-registrar-recruitment-2026-3094883",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_352caf93d1c337c50dc5",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CPAO Consultant for Pensioner Facility Cell Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/cpao-consultant-for-pensioner-facility-cell-recruitment-2026-apply-offline-3087087",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_0a05c023c473f0fb58ed",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NIT Raipur Project Associate I Recruitment 2026 - Apply Online",
-      "url": "https://www.freejobalert.com/articles/nit-raipur-project-associate-i-recruitment-2026-apply-online-3063751",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
-    },
-    {
-      "id": "alt_026939cf7dbd57d55d97",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "WBPSC Clerkship Answer Key 2026 Out - Download Part-I Session II and Session III Answer Key PDF",
-      "url": "https://www.freejobalert.com/articles/wbpsc-clerkship-answer-key-2026-3094874",
-      "detectedAt": "2026-12-29T11:52:24.673Z"
     }
   ]
 }

@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-30T18:53:35.328Z",
+  "updatedAt": "2026-12-31T00:45:59.950Z",
   "alerts": [
+    {
+      "id": "alt_88fbf0116bf39bc83238",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MPPSC Assistant Director Gramodyog Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_998d874185117a241a0e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/tripura-ica-young-professional-recruitment-2026-3095428",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_57c021ce7f5a28430749",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IAV Accountant Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iav-accountant-recruitment-2026-3095426",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_b3fa3569cfe00a588862",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_b29b06a19bbec59f662e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NaBFID Recruitment 2026 – Apply Online for 21 Analyst Posts",
+      "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-analyst-3095392",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_e132ef7aa686bff101b4",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NaBFID Senior Analyst & Senior Analyst Sector Recruitment 2026 – Apply Online for 10 Posts",
+      "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-senior-analyst-3095390",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_af4058eb54bd380d7cad",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CDPO Recruitment 2026 – Apply Offline for 11 Anganwadi Worker, Anganwadi Helper Posts",
+      "url": "https://www.freejobalert.com/articles/cdpo-recruitment-2026-anganwadi-helper-anganwadi-worker-3095388",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_503526b39f03b9977996",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "WAPCOS Recruitment 2026 – Apply Online for 33 Civil Engineer, GIS Expert and More Posts",
+      "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-civil-engineer-gis-expert-3095386",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_61f41c2a36a66652bd23",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "UDSC Project Assistant I Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/udsc-project-assistant-i-recruitment-2026-3095384",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_389f1c9a923f01d993e9",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "APHC Office Subordinate Recruitment 2026 – Apply Online for 1063 Posts",
+      "url": "https://www.freejobalert.com/articles/aphc-office-subordinate-recruitment-2026-3095382",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_f5231db543f71a64c4e8",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts",
+      "url": "https://www.freejobalert.com/articles/aphc-process-server-recruitment-2026-3095380",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_648f532098122ecdebc2",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "GRI Guest Faculty Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/gri-guest-faculty-recruitment-2026-3095378",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_6c3e909e6f797af65f3d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "APHC Record Assistant Recruitment 2026 – Apply Online for 10 Posts",
+      "url": "https://www.freejobalert.com/articles/aphc-record-assistant-recruitment-2026-3095376",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_8998cb63decbc89313fb",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District AYUSH Society Mahendergarh Yoga Instructor Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/district-ayush-society-mahendergarh-yoga-instructor-recruitment-2026-3095374",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
+    {
+      "id": "alt_b28b3389effdfd529fa3",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
+      "url": "https://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372",
+      "detectedAt": "2026-12-31T00:45:59.950Z"
+    },
     {
       "id": "alt_726b38e28756cff8aa72",
       "sourceId": "src-fja",
@@ -840,126 +960,6 @@
       "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
       "url": "https://www.freejobalert.com/articles/ilbs-recruitment-2026-lab-technician-nurse-3094684",
       "detectedAt": "2026-12-29T00:22:36.345Z"
-    },
-    {
-      "id": "alt_a6fe3429c27d00b15963",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
-      "url": "https://www.freejobalert.com/articles/ntr-district-health-society-asha-recruitment-2026-3094682",
-      "detectedAt": "2026-12-29T00:22:36.345Z"
-    },
-    {
-      "id": "alt_177256f2d91040e2fe9a",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "BRIC-THSTI Recruitment 2026 – Walkin for 5 Research Officer, Senior Technical Assistant and More Posts",
-      "url": "https://www.freejobalert.com/articles/bric-thsti-recruitment-2026-research-officer-3094632",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_1b21bcd6f06f2d577956",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NIHE Recruitment 2026 – Apply Online for 3 Junior Research Fellow, Field Worker and More Posts",
-      "url": "https://www.freejobalert.com/articles/nihe-recruitment-2026-junior-research-fellow-technical-assistant-3094630",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_4b3b0d5b8850e3d076dc",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "HPSC Exam Calendar 2027 Out - Post-Wise Exam Dates",
-      "url": "https://www.freejobalert.com/articles/hpsc-exam-calendar-2027-3094628",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_9db9e2795d59a023cd8d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "BISAG-N Young Professional Recruitment 2027 – Apply Offline for 200 Posts",
-      "url": "https://www.freejobalert.com/articles/bisag-n-young-professional-recruitment-2027-3094615",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_d9f6f9140da8c29e7a28",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MoEFCC Recruitment 2026 – Apply Offline for 4 Assistant, Stenographer and More Posts",
-      "url": "https://www.freejobalert.com/articles/moefcc-recruitment-2026-apply-offline-for-4-assistant-stenographer-and-more-posts-3094627",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_5538324c44a57c7a819e",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "RRC SWR Sports Quota Recruitment 2027 – Apply Online for 46 Group C & Group D Posts",
-      "url": "https://www.freejobalert.com/articles/rrc-swr-sports-quota-recruitment-2027-3094624",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_d9fc3fe0f2f599c566e1",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CRPF Tradesman Selection Process 2026: Check Stages, Preparation Tips & Final Merit List",
-      "url": "https://www.freejobalert.com/articles/crpf-tradesman-selection-process-3051003",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_8d736430bff2c70602d0",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CRPF Constable Tradesman Syllabus 2026: Check Exam Pattern and Subject-wise Topics",
-      "url": "https://www.freejobalert.com/articles/crpf-constable-tradesman-syllabus-3046911",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_e536a057f1cf1a5be618",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CRPF Admit Card 2026 Out - Download Constable Tradesman PET PST Hall Ticket",
-      "url": "https://www.freejobalert.com/articles/crpf-tradesman-pet-pst-admit-card-2026-3088046",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_c6e56155feb4967fc6e7",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CRPF Constable Tradesman Recruitment 2026 - Apply Online for 9195 Posts",
-      "url": "https://www.freejobalert.com/articles/crpf-constable-tradesmen-recruitment-2026-apply-online-for-9195-posts-3044777",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_5c9309d9c102a161a9c5",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "FSSAI Recruitment 2026 – Apply Offline for 34 Joint Director, Senior Manager and More Posts",
-      "url": "https://www.freejobalert.com/articles/fssai-recruitment-2026-apply-offline-for-34-joint-director-senior-manager-and-more-posts-3094622",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_7840c174e070c1e03e56",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ICAR-CPCRI Project Assistant Recruitment 2026 – Walkin for 22 Posts",
-      "url": "https://www.freejobalert.com/articles/icar-cpcri-project-assistant-palm-climber-recruitment-2026-3094620",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_265f271aaf6bb02f9703",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Goa Samagra Shiksha Recruitment 2026 – Walkin for 100 Technical Assistant, Accountant and More Posts",
-      "url": "https://www.freejobalert.com/articles/goa-samagra-shiksha-recruitment-2026-technical-assistant-accountant-3094618",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
-    },
-    {
-      "id": "alt_c3193bff5d10ea39967c",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "RRB NTPC Graduate Final Cut Off CEN 06/2025 2026 Out - Check Zone Wise Cut Off Marks",
-      "url": "https://www.freejobalert.com/articles/rrb-ntpc-graduate-final-cut-off-cen-062025-2026-3094616",
-      "detectedAt": "2026-12-28T12:52:37.635Z"
     }
   ]
 }

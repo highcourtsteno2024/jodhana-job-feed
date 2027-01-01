@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-31T19:17:24.235Z",
+  "updatedAt": "2027-01-01T01:03:15.749Z",
   "alerts": [
+    {
+      "id": "alt_01f497acaa745b96cd1f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MPPSC Assistant Director Industrial Health and Safety Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/mppsc-assistant-director-industrial-health-and-safety-recruitment-2026-3095733",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_7c69a8126fd0bfd002a1",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "HSSC Group C Posts Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/hssc-group-c-posts-cet-phase-ii-recruitment-2027-3095731",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_53d2d800580dc5474c78",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Health Society, Tiruvannamalai Recruitment 2027 – Apply Offline for 31 Nursing Therapist / Therapeutic Assistant and More Posts",
+      "url": "https://www.freejobalert.com/articles/district-health-society-tiruvannamalai-recruitment-2027-nursing-3095729",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_76b3c33a0c8f58cd78c4",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DW & CW & EO, Ananthapuramu Recruitment 2026 – Apply Offline for 160 Anganwadi Helper, Anganwadi Worker Posts",
+      "url": "https://www.freejobalert.com/articles/dw-cw-eo-ananthapuramu-recruitment-2026-anganwadi-helper-3095699",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_7fdc9c44d1281cc79785",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
+      "url": "https://www.freejobalert.com/articles/kssm-recruitment-2026-confidential-assistant-state-programme-manager-3095697",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_6538a68d235940bd43ef",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Regional Mental Hospital Ratnagiri Recruitment 2026 – Apply Offline for 3 DEO, Medical Coordinator and More Posts",
+      "url": "https://www.freejobalert.com/articles/regional-mental-hospital-ratnagiri-recruitment-2026-deo-3095695",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_b1c448d62a5774d80892",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "UKSSSC Recruitment 2026 – Apply Online for 20 Deputy Librarian, Library Clerk Posts",
+      "url": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-library-clerk-deputy-librarian-3095693",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_d258bfaa87234b70c1f6",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NCAHP Senior Consultant Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/ncahp-sr-consultant-recruitment-2026-3095691",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_223c3ab90067c42f9285",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MMMUT Startup Ecosystem Manager Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/mmmut-startup-ecosystem-manager-recruitment-2026-3095689",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_78ae1e344b0d0944a69d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DSCI Director Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/dsci-director-recruitment-2026-3095687",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_94f28969406fe8caa191",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NIT Tiruchirappalli JRF/Project Associate I Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/nit-tiruchirappalli-jrf-project-associate-i-recruitment-2026-3095685",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_a4e178bf94f05d116790",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Raipur Recruitment 2026 – Walkin for 5 DEO, Laboratory Technician and More Posts",
+      "url": "https://www.freejobalert.com/articles/aiims-raipur-recruitment-2026-deo-laboratory-technician-3095683",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_7e47cbeac1e94b0f4f71",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "GMRC Recruitment 2026 – Apply Online for 7 Draughtsman / Auto CAD Operator, Deputy General Manager and More Posts",
+      "url": "https://www.freejobalert.com/articles/gmrc-recruitment-2026-draughtsman-auto-cad-operator-3095681",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_dd102031cdffb2d8430b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICMR-NIRWOH Project Technical Support-III Recruitment 2026 – Apply Online for 2 Posts",
+      "url": "https://www.freejobalert.com/articles/icmr-nirwoh-project-technical-support-iii-recruitment-2026-3095679",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
+    {
+      "id": "alt_a2e9f54b7376b19e7c8e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "GTBH Junior Resident Recruitment 2026 – Apply Online for 39 Posts",
+      "url": "https://www.freejobalert.com/articles/gtbh-junior-resident-mbbs-recruitment-2026-3095677",
+      "detectedAt": "2027-01-01T01:03:15.749Z"
+    },
     {
       "id": "alt_811441d79fd90d560597",
       "sourceId": "src-fja",
@@ -839,126 +959,6 @@
       "sourceName": "SarkariResult Latest Jobs",
       "title": "UPSRTC Bus Conductor Online Form 2027 | Last Date : 08/01/2027",
       "url": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_76ae0565526a2bc2a4fc",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "IIM Sambalpur Various Post Online Form 2026 | Last Date : 11/01/2027",
-      "url": "https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_1802e08888061679c9fe",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
-      "url": "https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_826758040dbf1f5c9584",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_0c2c911c7b41298b8d57",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/kvk-kumher-technology-agent-recruitment-2026-3095033",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_86a3c8dd80446eef2898",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/tmc-project-technical-support-ii-recruitment-2026-3095031",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_e4c75ca6a172f9a8f83b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 78 Junior Executive, Junior Accounts Officer and More Posts",
-      "url": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_d0fe366c43fc91fe0f53",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Kudumbashree Alappuzha Service Provider Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/kudumbashree-alappuzha-service-provider-recruitment-2026-3095027",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_be94780c07954dda0703",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "TMH IT Technical Engineer Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_da3c7f5aece37eeb3748",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ILBS Project Technical Support III (Molecular and Cellular Medicine) Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/ilbs-project-technical-support-iii-recruitment-2026-3095023",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_72ef642d9d3e7255412f",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ARTPPG State Information Commissioner Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/artppg-state-information-commissioner-recruitment-2026-3095021",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_b44509d550bcdac1fc0c",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Nagaland University Project Associate I Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/nagaland-university-project-associate-i-pa-i-recruitment-2026-3095019",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_b3de9cc0d4c7e6b7d8a2",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IIIT Kota Medical Officer Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/iiit-kota-medical-officer-on-contract-recruitment-2026-3095017",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_d8464f484d1648b9e028",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support and Dietician Posts",
-      "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-and-dietician-3095015",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_ae78aa49048cb0b64f41",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SJHIFM District Field Associates Recruitment 2026 – Apply Online for 23 Posts",
-      "url": "https://www.freejobalert.com/articles/sjhifm-district-field-associates-recruitment-2026-3095013",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_de6bf3b07ea0dec6deab",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SJHIFM Recruitment 2026 – Apply Online for 26 Interns, Research Assistant and More Posts",
-      "url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2026-interns-research-assistant-3095011",
       "detectedAt": "2026-12-29T19:26:15.808Z"
     }
   ]

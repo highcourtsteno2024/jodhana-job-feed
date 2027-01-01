@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2027-01-01T12:00:02.174Z",
+  "updatedAt": "2027-01-01T19:38:35.121Z",
   "alerts": [
+    {
+      "id": "alt_fdcbfbf9cb26b6a2df22",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Indian Airforce Agniveervayu Intake 01/2028 Online Form 2027 | Last Date : 01/02/2027",
+      "url": "https://www.sarkariresult.com/force/indian-airforce-agniveervayu-01-2028/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_0cfbace58ba4a41d62e2",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "HPRCA Assistant Craft Instructor Online Form 2027 | Last Date : 23/01/2027",
+      "url": "https://www.sarkariresult.com/2026/hprca-assistant-craft-instructor-dce26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_0303fe706070c265b8c6",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UPESSC UPTET Correction / Edit Form 2026 for February 2027 Exam",
+      "url": "https://www.sarkariresult.com/2026/uptet-10-2026-feb27exam/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_25f6e5f6abeeb7f6e6be",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Uttarakhand UKPSC RO / ARO Online Form 2027 | Last Date : 20/01/2027",
+      "url": "https://www.sarkariresult.com/2027/ukpsc-ro-aro-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_f3865dbe89418ac3c242",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Delhi DSSSB Nursing Officer and Other Post Online Form 2027 | Last Date : 05/02/2027",
+      "url": "https://www.sarkariresult.com/2027/delhi-dsssb-07-2026/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_c8d21f84eca8d2bc0a4c",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Assam Rifles Rally Recruitment Online Form 2026 Re Open| Last Date : 18/01/2027",
+      "url": "https://www.sarkariresult.com/2026/assam-rifles-rally-nov26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_38510bce6f2259b6d41e",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UKPSC Junior Engineer Service Exam Online Form 2026-27 | Last Date : 19/01/2027",
+      "url": "https://www.sarkariresult.com/2026/ukpsc-junior-engineer-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_cac07bc638d65a97d4e6",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UKPSC Assistant Engineer Online Form 2026-27 | Last Date : 19/01/2027",
+      "url": "https://www.sarkariresult.com/2026/ukpsc-assistant-engineer-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_db4acfec8df1e145bf0a",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "UPSSSC UP Pharmacist Document Uploading 2026 | advt. No. 01-Exam/2026",
+      "url": "https://www.sarkariresult.com/upsssc/upsssc-pharmacist-01-2026/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_77ad15c50bfc045868da",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "JIPMER Assistant Professor Online Form 2027 | Last Date : 30/01/2026",
+      "url": "https://www.sarkariresult.com/2027/jipmer-assistant-professor-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_c5303f1e135720d6a743",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "LIC HFL Junior Assistant Online Form 2027 | Last Date : 04/01/2027",
+      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_5c672739761c390eafba",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "Bihar BPSC Assistant Education Development Officer AEDO Online Form 2026 | Last Date : 30/12/2026",
+      "url": "https://www.sarkariresult.com/2026/bpsc-aedo-16-2026/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_3f3db2d192730836a11a",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "CGPSC State Service Exam SSE Online Form 2027|Last Date:02/02/2027",
+      "url": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_f55a1ac9d85810d82677",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "DGE NCS Young Professional Online Form 2027| Last Date:25/01/2027",
+      "url": "https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_79737e061a7148739ed0",
+      "sourceId": "src-sarkari",
+      "sourceName": "SarkariResult Latest Jobs",
+      "title": "IOCL Gujarat Refinery Apprentice Online Form 2027 |Last Date:11/01/2027",
+      "url": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_31783415e4061e957ecd",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NIT Goa Administrative Officer Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/nit-goa-administrative-officer-training-placement-recruitment-2027-3095973",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_13d12833d64fbdbd71f4",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "OKDISCD Field Investigator Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/okdiscd-field-investigator-recruitment-2027-3095971",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_9167c70428be2677371c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts",
+      "url": "https://www.freejobalert.com/articles/bric-nabi-recruitment-2027-scientist-d-scientist-c-3095969",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_4b242d5aa6a240b19a69",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Innovsource Technician (CSSD) Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/innovsource-technician-cssd-recruitment-2026-3095967",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_fb0d0d9f315f56963146",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NAM Medical Officer Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/nam-medical-officer-unani-recruitment-2027-3095965",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_a9a715c751ad103d0adc",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "GKK Recruitment 2027 – Apply Offline for 8 Peon, Zonal Assistant and More Posts",
+      "url": "https://www.freejobalert.com/articles/gkk-recruitment-2027-peon-zonal-assistant-day-care-attendant-3095963",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_627402eebe2de9011232",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
+      "url": "https://www.freejobalert.com/articles/cdb-recruitment-2026-udc-deputy-director-3095961",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_405ae198a8af464fa410",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICDS Bharatpur Recruitment 2027 – Apply Offline for 2 Anganwadi Worker, Anganwadi Sahayika Posts",
+      "url": "https://www.freejobalert.com/articles/icds-bharatpur-recruitment-2027-anganwadi-worker-anganwadi-sahayika-3095959",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_64e81574302a453eec4f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IISER Kolkata Consultant, Audit Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/iiser-kolkata-consultant-audit-recruitment-2027-3095957",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_02d0a037ba12fbce116e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "KU Recruitment 2027 – Walkin for 2 Junior Research Fellow, Senior Research Fellow Posts",
+      "url": "https://www.freejobalert.com/articles/ku-recruitment-2027-junior-research-fellow-senior-research-fellow-3095955",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_058d6bfa9449b449a673",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DC Hamirpur Naib Tehsildar Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/dc-hamirpur-naib-tehsildar-recruitment-2026-3095953",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_3db8ac805ab509b1e19f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/cutn-subject-experts-recruitment-2027-3095951",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_52b4b75cc88b714ed192",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RIE Bhubaneswar Assistant Professor Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/rie-bhubaneswar-recruitment-2027-assistant-professor-3095949",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_c5c362df41d14e5f05f0",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SI-MET Confidential Assistant to Principal Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/si-met-confidential-assistant-ca-to-principal-recruitment-2027-3095947",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
+    {
+      "id": "alt_09677e8148cadd16ef90",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MANIT Bhopal Temporary Faculty Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/manit-bhopal-recruitment-2027-temporary-faculty-3095945",
+      "detectedAt": "2027-01-01T19:38:35.121Z"
+    },
     {
       "id": "alt_dee2e894fd55f86d2d97",
       "sourceId": "src-fja",
@@ -720,246 +960,6 @@
       "title": "WBPRB Constable Recruitment 2026 – Apply Online",
       "url": "https://www.freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396",
       "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_9d20de91d4a9f3989d87",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "WBPRB Rifleman Recruitment 2026 – Apply Online for 985 Posts",
-      "url": "https://www.freejobalert.com/articles/wbprb-rifleman-recruitment-2026-3095394",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_fb0c2806afca115951fe",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IIT Guwahati Project Technician (Electronics and Electrical Engineering) Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/iit-guwahati-project-technician-electronics-recruitment-2026-3095231",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_5d82a95210afeb8dce51",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Jadavpur University Project Associate II Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/jadavpur-university-project-associate-ii-recruitment-2026-3095229",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_bf85714e83d9ec5d1eed",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Punjabi University M.Sc. Mathematics (A.M.C) & Food and Nutrition Sem-II Result 2026 Out - Check Online @ results.pupexamination.ac.in",
-      "url": "https://www.freejobalert.com/articles/pup-m-sc-sem-ii-result-2026-3095227",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_8f0a9336edc1f885f218",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "University of Mumbai B.A/M.A Five Year Integrated Course (Pali) Sem-IX Revised CBCS Result 2026 Out - Check Online @ mumresults.in",
-      "url": "https://www.freejobalert.com/articles/mu-ba-ma-pali-sem-ix-result-2026-3095226",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_9a6db5c34632691d3f87",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CBPBU Supplementary Ph.D. Course Work Admit Card 2026 Out",
-      "url": "https://www.freejobalert.com/articles/cbpbu-supplementary-ph-d-course-work-admit-card-2026-3095225",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_3fc852f2e7084b533e6d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Purulia CMOH DV Schedule 2026 Out - Download Pharmacist (RBSK) & Pharmacist (NUHM) List PDF",
-      "url": "https://www.freejobalert.com/articles/purulia-cmoh-pharmacist-dv-schedule-2026-3095224",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_e999247ece25ea8b19c6",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "VNSGU Non Teaching Result 2026 Out - Download Assistant Librarian, Technical Assistant & Other Posts PDF",
-      "url": "https://www.freejobalert.com/articles/vnsgu-non-teaching-assistant-librarian-result-2026-3095223",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_3a43b33ec35ef034ee26",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "GPSC District Malaria Officer Interview Schedule 2026 Out - Download Phase 1 Programme PDF",
-      "url": "https://www.freejobalert.com/articles/gpsc-district-malaria-officer-interview-schedule-2026-3095222",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_334d99d5c734b15dbf55",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Sukma NHM CHO Final Merit List 2026 Out - Download Community Health Officer, Nursing Officer & Other Posts PDF",
-      "url": "https://www.freejobalert.com/articles/sukma-nhm-nursing-officer-final-merit-list-2026-3095221",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_e2569c1d143032bff05d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "TN DMA Sanitary Inspector Revised Counselling Schedule 2026 Out - Download Corrigendum PDF",
-      "url": "https://www.freejobalert.com/articles/tn-dma-sanitary-inspector-revised-counselling-schedule-2026-3095220",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_1657f2d69ef0a9cb51dd",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SSC WR Junior Chemist Eligible List 2026 Out - Download Provisionally Eligible & Final Rejection List PDF",
-      "url": "https://www.freejobalert.com/articles/ssc-wr-junior-chemist-eligible-list-2026-3095219",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_a2e912a6c12afbcd5b11",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF",
-      "url": "https://www.freejobalert.com/articles/kea-rto-motor-vehicle-inspector-syllabus-3095218",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_287d205ae540ca9229a2",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CGPSC State Service Exam Interview Schedule 2026 Out - Download DV & Interview Date PDF",
-      "url": "https://www.freejobalert.com/articles/cgpsc-state-service-exam-interview-schedule-2026-3095217",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_29ee4db5de8aa4e7794e",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "UPBDMFR Economics and Statistics Officer Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/upbdmfr-economics-and-statistics-officer-recruitment-2026-3095216",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_2b669312c749cbe67021",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "BMC Recruitment 2026 – Apply Offline for 2 Registrar, House Officer Posts",
-      "url": "https://www.freejobalert.com/articles/bmc-recruitment-2026-registrar-house-officer-3095214",
-      "detectedAt": "2026-12-30T11:27:34.849Z"
-    },
-    {
-      "id": "alt_7dbdc7e988b03f6a56d2",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Nainital Bank Advisor - IT Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-advisor-it-on-contract-recruitment-2026-3095049",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_2bfa0bed0cfe936fdd24",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "AIIMS New Delhi Project Research Scientist I (Radiation Oncology) Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_5178a52703182295a7aa",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Nainital Bank Advisor - STC Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-advisor-stc-on-contract-recruitment-2026-3095045",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_d9bfa1d008cd8c00cb7e",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Nainital Bank HR Advisor Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_7bd3c8d2b9ced918a710",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KRCL Chief Operations Manager Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/krcl-chief-operations-manager-com-recruitment-2026-3095041",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_dd7e61b322f340195abe",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "RCM Bhavnagar Monitoring & Evaluation Expert Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/rcm-bhavnagar-monitoring-evaluation-expert-recruitment-2026-3095039",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_c48dfc0f142e62b795ea",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CMO Ghazipur Recruitment 2026 – Apply Offline for 57 ASHA and Urban ASHA Posts",
-      "url": "https://www.freejobalert.com/articles/cmo-ghazipur-recruitment-2026-asha-and-urban-asha-3095007",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_f20ebd833dae4b0b9d63",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ICAR-SBI Young Professional I Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/icar-sbi-young-professional-i-recruitment-2026-3095005",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_0c77eb0ee69d770b0702",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Pudukkottai Forest Department Recruitment 2026 – Apply Online for Intern / Naturalist Posts",
-      "url": "https://www.freejobalert.com/articles/pudukkottai-forest-department-intern-naturalist-recruitment-2026-3095003",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_dc032b54a0c977a79872",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MTR Veterinary Doctor Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/mtr-veterinary-doctor-recruitment-2026-3095001",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_7b2e1631cd345d388eaa",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "ICAR-IISS Young Professional-II Recruitment 2026 – Walk-in",
-      "url": "https://www.freejobalert.com/articles/icar-iiss-young-professional-ii-recruitment-2026-3094999",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_bb73b2c0b934e00780fa",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "KNU Guest Lecturer Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/knu-guest-lecturer-law-recruitment-2026-3094997",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_bf59dbdeedf01f503c36",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "GUDM Water Supply and Sewerage Expert Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/gudm-water-supply-and-sewerage-expert-recruitment-2026-3094995",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_ba62462bb4bbef802b3f",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CSIR-CMERI CoEFM Project Assistant – II Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
     }
   ]
 }

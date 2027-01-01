@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2027-01-01T01:03:15.749Z",
+  "updatedAt": "2027-01-01T12:00:02.174Z",
   "alerts": [
+    {
+      "id": "alt_dee2e894fd55f86d2d97",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/kerala-house-photographer-recruitment-2027-3095859",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_cb02a63a077330552500",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Bhubaneswar Recruitment 2026 – Apply Online for 2 Research Associate, Project Technical Staff Posts",
+      "url": "https://www.freejobalert.com/articles/aiims-bhubaneswar-recruitment-2026-research-associate-3095857",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_1a4ac2686619f4bbd766",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IICA Senior Consultant (Estate Management) Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iica-senior-consultant-estate-management-recruitment-2026-3095855",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_d0f0b184dbb82c9bbdca",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IICA Consultant- Resident Engineer Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iica-consultant-resident-engineer-recruitment-2026-3095853",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_107e9a8a2d7b35792dc8",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "HPPWD Recruitment 2027 – Apply Offline for 3 Multi Task Worker and MTW Posts",
+      "url": "https://www.freejobalert.com/articles/hppwd-recruitment-2027-multi-task-worker-and-mtw-3095851",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_f072b618cefeb0eddf6f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CSIR-CGCRI Project Associate I Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/csir-cgcri-project-associate-i-pat-i-recruitment-2027-3095849",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_a36c289179f451e9ea8e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Bhopal Office Helper Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/aiims-bhopal-office-helper-recruitment-2027-3095847",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_a2bd9818f6f203da8f02",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICAR-CIFE Young Professional II Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/icar-cife-young-professional-ii-yp-ii-recruitment-2027-3095845",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_9e2d87fb5387a14cbf04",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ICMR-NIVCR Senior Consultant Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/icmr-nivcr-senior-consultant-scientific-technical-recruitment-2027-3095843",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_197740eddd0df8fbdd5c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BHEL Rajbhasha Translator Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/bhel-rajbhasha-translator-fta-gr-iii-recruitment-2027-3095841",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_eec2cfb7cb2061b3244b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BHEL Recruitment 2027 – Walkin for 3 Medical Practitioner, General Surgeon and More Posts",
+      "url": "https://www.freejobalert.com/articles/bhel-recruitment-2027-medical-practitioner-general-surgeon-3095839",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_bd856aeceaeea8e89c16",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "BHEL PTMC Specialist Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/bhel-recruitment-2027-ptmc-specialist-3095837",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_a80978b55b505b84fb85",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IISER Bhopal Junior Research Fellow Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iiser-bhopal-junior-research-fellow-jrf-recruitment-2027-3095835",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_31e7a40a32742cd41898",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "PJTAU Teaching Associate (Centre for Natural Resource and Environment) Recruitment 2026 – Walkin",
+      "url": "https://www.freejobalert.com/articles/pjtau-teaching-associate-centre-for-natural-resource-recruitment-2026-3095833",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
+    {
+      "id": "alt_4c861c49b91c44ec6d5b",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Collectorate Mahabubabad District Road Safety Coordinator Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/collectorate-mahabubabad-district-road-safety-recruitment-2026-3095831",
+      "detectedAt": "2027-01-01T12:00:02.174Z"
+    },
     {
       "id": "alt_01f497acaa745b96cd1f",
       "sourceId": "src-fja",
@@ -840,126 +960,6 @@
       "title": "CSIR-CMERI CoEFM Project Assistant – II Recruitment 2026 – Walkin",
       "url": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
       "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_ec5ad1bbff6c73a367cd",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SJU Recruitment 2026 – Apply Online for 3 Office Assistant, Physics Lab Assistant and More Posts",
-      "url": "https://www.freejobalert.com/articles/sju-recruitment-2026-office-assistant-physics-lab-assistant-3094991",
-      "detectedAt": "2026-12-30T01:02:09.888Z"
-    },
-    {
-      "id": "alt_5c672739761c390eafba",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "Bihar BPSC Assistant Education Development Officer AEDO Online Form 2026 | Last Date : 30/12/2026",
-      "url": "https://www.sarkariresult.com/2026/bpsc-aedo-16-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_3f3db2d192730836a11a",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "CGPSC State Service Exam SSE Online Form 2027|Last Date:02/02/2027",
-      "url": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_f55a1ac9d85810d82677",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "DGE NCS Young Professional Online Form 2027| Last Date:25/01/2027",
-      "url": "https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_79737e061a7148739ed0",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "IOCL Gujarat Refinery Apprentice Online Form 2027 |Last Date:11/01/2027",
-      "url": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_e410122e8f667271de6f",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "Madras High Court Various Post Online Form 2027|Last Date:27/01/2027",
-      "url": "https://www.sarkariresult.com/2027/madras-hc-various-post-dec/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_a546e03fafe0b2e0590c",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "UP Special Educator Various Districts Post Online Form 2026 | Last Date : 31/12/2026",
-      "url": "https://www.sarkariresult.com/2026/up-special-educator-dec26/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_4cb6cae97ec7706bfbef",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "UP Special Educator Various District Post Online Form 2026 | Last Date : 01/01/2027",
-      "url": "https://www.sarkariresult.com/2026/up-special-educator-sep26/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_12c507c73e038308df6f",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "UP Firozabad ECCE Educator Online Form 2026 | Last Date : 01/01/2027",
-      "url": "https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_aa6149cf2c747b8074ba",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "Railway RRB Group D CEN 10/2026 Online Form 2027 | Last Date : 03/02/2027",
-      "url": "https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_c5303f1e135720d6a743",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "LIC HFL Junior Assistant Online Form 2027 | Last Date : 10/01/2027",
-      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_855dd029fd1804c56376",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "Indian Airforce AFCAT 01/2027 Edit / Correction Form | Last Date : 27/12/2026",
-      "url": "https://www.sarkariresult.com/2026/airforce-afcat-01-2027/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_31e787b053c8da228964",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "MPPSC Pre 2027 Online Form | Last Date : 08/01/2027",
-      "url": "https://www.sarkariresult.com/2027/mppsc-pre-15-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_6dbb9227faab72eb61a3",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "MPPSC State Forest Service SFS Online Form 2027 | Last Date:08/01/2027",
-      "url": "https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
-    },
-    {
-      "id": "alt_88913e929d54d057982a",
-      "sourceId": "src-sarkari",
-      "sourceName": "SarkariResult Latest Jobs",
-      "title": "UPSRTC Bus Conductor Online Form 2027 | Last Date : 08/01/2027",
-      "url": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
-      "detectedAt": "2026-12-29T19:26:15.808Z"
     }
   ]
 }

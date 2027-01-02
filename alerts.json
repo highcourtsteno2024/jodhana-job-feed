@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2027-01-02T01:00:18.282Z",
+  "updatedAt": "2027-01-02T10:59:21.596Z",
   "alerts": [
+    {
+      "id": "alt_0c0290b6c11772f120a8",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ILBS Senior Research Fellow Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/ilbs-senior-research-fellow-srf-recruitment-2027-3096052",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_fbc6ad91f24d01d6e631",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SKIMS Senior Resident Recruitment 2026 – Walk-in for 3 Posts",
+      "url": "https://www.freejobalert.com/articles/skims-senior-resident-recruitment-2026-3096050",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_f15de4211b67f84f1b5f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Deendayal Port Authority Deputy Chief Engineer Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/deendayal-port-authority-deputy-chief-engineer-recruitment-2026-apply-online-3096048",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_6f5cef9747998cd982ea",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "TMC HBCH Varanasi Recruitment 2027 – Apply Online for Senior Resident / Medical Officer Posts",
+      "url": "https://www.freejobalert.com/articles/tmc-hbch-varanasi-senior-resident-medical-officer-recruitment-2027-3096046",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_62b2cde5bdf02c1bf18c",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Forest Office, Ranipet Intern Naturalist Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/district-forest-office-ranipet-intern-naturalist-recruitment-2027-apply-online-3096044",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_4494f13e3dde970a9d0e",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "HBCH&RC Muzaffarpur Recruitment 2027 – Walkin for 128 MTS, Nurse Posts",
+      "url": "https://www.freejobalert.com/articles/hbch-rc-muzaffarpur-recruitment-2027-mts-nurse-3096042",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_cabab2f838a24fb62716",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "ESIC Hospital Kota Recruitment 2027 – Walkin for 16 Specialist, Senior Resident Posts",
+      "url": "https://www.freejobalert.com/articles/esic-hospital-kota-recruitment-2027-walkin-for-16-specialist-senior-resident-posts-3096040",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_342ef05511d888c16630",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "UJVNL Diploma Apprentice Recruitment 2027 – Apply Online for 10 Posts",
+      "url": "https://www.freejobalert.com/articles/ujvnl-diploma-apprentice-recruitment-2027-3096038",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_f460735ca051c1d7e7d1",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SPA Delhi Consultant Engineer Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/spa-delhi-consultant-engineer-civil-recruitment-2027-3096036",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_8ecf9bc63c0ab6103a42",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "AIIMS Jodhpur Recruitment 2027 – Apply Online for 2 Research Officer, Yoga Therapist Posts",
+      "url": "https://www.freejobalert.com/articles/aiims-jodhpur-recruitment-2027-research-officer-and-yoga-therapist-3096034",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_69493d299d10f00c3a7d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MAMC Recruitment 2027 – Walkin for 3 Laboratory Technician, Scientist-C and More Posts",
+      "url": "https://www.freejobalert.com/articles/mamc-recruitment-2027-laboratory-technician-scientist-c-3096032",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_fcddfd3a53a77f6b7a69",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "DHS Tirupathur Yoga and Naturopathy Consultant Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/dhs-tirupathur-yoga-and-naturopathy-consultant-recruitment-2027-3096030",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_1288ff1c0c7159d3c071",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Health Society, Tirupathur Yoga and Naturopathy Medical Consultant Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/district-health-society-tirupathur-yoga-recruitment-2027-3096028",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_3ad9fb873cc9162505a3",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "JIPMER Recruitment 2027 – Apply Online for 3 Project Associate, Project Research Scientist and More Posts",
+      "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2027-project-associate-3096026",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
+    {
+      "id": "alt_f4dc2494d2ce04c81952",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "RVSKVV Recruitment 2026 – Apply Online for 55 Stenographer, Peon/Chaukidar and More Posts",
+      "url": "https://www.freejobalert.com/articles/rvskvv-recruitment-2026-apply-online-for-55-stenographer-peon-chaukidar-and-more-posts-3096024",
+      "detectedAt": "2027-01-02T10:59:21.596Z"
+    },
     {
       "id": "alt_cc21b5019d8ea38c513f",
       "sourceId": "src-fja",
@@ -840,126 +960,6 @@
       "title": "Ranipet Forest Division Recruitment 2026 – Apply Online for Nature Conservation Practitioner (Intern / Naturalist) Posts",
       "url": "https://www.freejobalert.com/articles/ranipet-forest-division-nature-conservation-recruitment-2026-3095616",
       "detectedAt": "2026-12-31T11:47:01.544Z"
-    },
-    {
-      "id": "alt_21f0a3049d372d454177",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IIT Guwahati Product Manager Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/iit-guwahati-product-manager-recruitment-2026-3095614",
-      "detectedAt": "2026-12-31T11:47:01.544Z"
-    },
-    {
-      "id": "alt_88fbf0116bf39bc83238",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MPPSC Assistant Director Gramodyog Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/mppsc-assistant-director-gramodyog-handloom-recruitment-2026-3095430",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_998d874185117a241a0e",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/tripura-ica-young-professional-recruitment-2026-3095428",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_57c021ce7f5a28430749",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "IAV Accountant Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/iav-accountant-recruitment-2026-3095426",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_b3fa3569cfe00a588862",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/raiganj-university-junior-research-fellow-jrf-recruitment-2026-3095424",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_b29b06a19bbec59f662e",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NaBFID Recruitment 2026 – Apply Online for 21 Analyst Posts",
-      "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-analyst-3095392",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_e132ef7aa686bff101b4",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NaBFID Senior Analyst & Senior Analyst Sector Recruitment 2026 – Apply Online for 10 Posts",
-      "url": "https://www.freejobalert.com/articles/nabfid-recruitment-2026-senior-analyst-3095390",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_af4058eb54bd380d7cad",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "CDPO Recruitment 2026 – Apply Offline for 11 Anganwadi Worker, Anganwadi Helper Posts",
-      "url": "https://www.freejobalert.com/articles/cdpo-recruitment-2026-anganwadi-helper-anganwadi-worker-3095388",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_503526b39f03b9977996",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "WAPCOS Recruitment 2026 – Apply Online for 33 Civil Engineer, GIS Expert and More Posts",
-      "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-civil-engineer-gis-expert-3095386",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_61f41c2a36a66652bd23",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "UDSC Project Assistant I Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/udsc-project-assistant-i-recruitment-2026-3095384",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_389f1c9a923f01d993e9",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "APHC Office Subordinate Recruitment 2026 – Apply Online for 1063 Posts",
-      "url": "https://www.freejobalert.com/articles/aphc-office-subordinate-recruitment-2026-3095382",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_f5231db543f71a64c4e8",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts",
-      "url": "https://www.freejobalert.com/articles/aphc-process-server-recruitment-2026-3095380",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_648f532098122ecdebc2",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "GRI Guest Faculty Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/gri-guest-faculty-recruitment-2026-3095378",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_6c3e909e6f797af65f3d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "APHC Record Assistant Recruitment 2026 – Apply Online for 10 Posts",
-      "url": "https://www.freejobalert.com/articles/aphc-record-assistant-recruitment-2026-3095376",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_8998cb63decbc89313fb",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "District AYUSH Society Mahendergarh Yoga Instructor Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/district-ayush-society-mahendergarh-yoga-instructor-recruitment-2026-3095374",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
     }
   ]
 }

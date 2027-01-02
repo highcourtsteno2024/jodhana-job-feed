@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2027-01-01T19:38:35.121Z",
+  "updatedAt": "2027-01-02T01:00:18.282Z",
   "alerts": [
+    {
+      "id": "alt_cc21b5019d8ea38c513f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "VBSPU Recruitment 2027 – Walkin for 7 Guest Lecturer Posts",
+      "url": "https://www.freejobalert.com/articles/vbspu-recruitment-2027-guest-lecturer-3095975",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_1408adab6fbdc469bbb2",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "VBSPU Professor of Practice Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/vbspu-recruitment-2026-professor-of-practice-3094184",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_b35b508bd127bc4b3e53",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Allahabad Museum Finance cum Accounts Officer Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/allahabad-museum-finance-cum-accounts-officer-recruitment-2027-3095943",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_5ebf543a2355da1d7170",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "Department of Fisheries and Fishermen Welfare Recruitment 2027 – Apply Online for 6 Administrative-cum-MIS Assistant and More Posts",
+      "url": "https://www.freejobalert.com/articles/department-of-fisheries-and-fishermen-welfare-recruitment-2027-3095941",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_712a781898efe21e53bb",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "IIEST Shibpur Project Fellow Recruitment 2026 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/iiest-shibpur-project-fellow-recruitment-2026-3095939",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_d9694249e98f64a58ac3",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Programme Officer (ICDS), Mau Anganwadi Sahayika Recruitment 2026 – Apply Online for 200 Posts",
+      "url": "https://www.freejobalert.com/articles/district-programme-officer-icds-mau-anganwadi-recruitment-2026-3095937",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_ab629231faeed9951a41",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "INCOIS Recruitment 2027 – Apply Online for 2 Administrative Officer, Project Scientist Posts",
+      "url": "https://www.freejobalert.com/articles/incois-recruitment-2027-administrative-officer-project-scientist-i-3095935",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_87a0466ab76a5b64f29f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Health Society, Nabarangapur Recruitment 2027 – Walkin for 5 Nutritionist, Clinical Psychologist and More Posts",
+      "url": "https://www.freejobalert.com/articles/district-health-society-nabarangapur-recruitment-2027-nutritionist-3095933",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_4fc06e235986517ebbb3",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MAHA-Metro Chief Vigilance Officer Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/maha-metro-chief-vigilance-officer-cvo-recruitment-2027-3095931",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_80f743083bdb91e21277",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NBCFDC Recruitment 2026 – Apply Offline for 2 Young Professional, Field Officer Posts",
+      "url": "https://www.freejobalert.com/articles/nbcfdc-recruitment-2026-young-professional-field-officer-3095929",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_13f0d8b05b99c9c7f99f",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "District Homoeopathic Medical Officer, Sultanpur Yoga Instructor Recruitment 2026 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/district-homoeopathic-medical-officer-sultanpur-recruitment-2026-yoga-3095927",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_f19eacff45a5218d7f92",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "NSIC Principal Consultant, Senior Consultant Recruitment 2027 – Apply Offline",
+      "url": "https://www.freejobalert.com/articles/nsic-principal-consultant-senior-consultant-recruitment-2027-3095925",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_263f14958cdce9f6ac83",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "MCD GLMH Senior Resident Recruitment 2027 – Walkin",
+      "url": "https://www.freejobalert.com/articles/mcd-glmh-senior-resident-anesthesia-recruitment-2027-3095923",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_fa365d81aa5ed54dd0e0",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "CSIR-CECRI Recruitment 2027 – Walkin for 6 Project Associate, Project Assistant and More Posts",
+      "url": "https://www.freejobalert.com/articles/csir-cecri-recruitment-2027-project-associate-project-assistant-3095921",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
+    {
+      "id": "alt_b76fb3be97ad7ea0c41d",
+      "sourceId": "src-fja",
+      "sourceName": "FreeJobAlert RSS Feed",
+      "title": "SAU Scientific Administrative Assistant Recruitment 2027 – Apply Online",
+      "url": "https://www.freejobalert.com/articles/sau-scientific-administrative-assistant-recruitment-2027-3095919",
+      "detectedAt": "2027-01-02T01:00:18.282Z"
+    },
     {
       "id": "alt_fdcbfbf9cb26b6a2df22",
       "sourceId": "src-sarkari",
@@ -840,126 +960,6 @@
       "title": "District AYUSH Society Mahendergarh Yoga Instructor Recruitment 2026 – Apply Offline",
       "url": "https://www.freejobalert.com/articles/district-ayush-society-mahendergarh-yoga-instructor-recruitment-2026-3095374",
       "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_b28b3389effdfd529fa3",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
-      "url": "https://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372",
-      "detectedAt": "2026-12-31T00:45:59.950Z"
-    },
-    {
-      "id": "alt_726b38e28756cff8aa72",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
-      "url": "https://www.freejobalert.com/articles/nhidcl-recruitment-2026-senior-expert-and-expert-3095422",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_6f3b0aab464e3b23e3af",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Kudumbashree District Mission Kollam NRLM Office Secretarial Staff Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/kudumbashree-district-mission-kollam-nrlm-office-recruitment-2026-3095420",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_ccde21449635ae337430",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/mpa-sr-accounts-officer-recruitment-2026-3095418",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_513ceeadb3adcbd9fc31",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "WAPCOS Recruitment 2026 – Apply Online for 195 Computer Operator NonTechnical, Civil Engineer and More Posts",
-      "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-computer-operator-nontechnical-3095416",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_0de1cee1a0e6ac74492b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
-      "url": "https://www.freejobalert.com/articles/mppsc-recruitment-2026-assistant-engineer-3095414",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_45484248260f7ff2e212",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MPPSC Mining Inspector Recruitment 2026 – Apply Online for 72 Posts",
-      "url": "https://www.freejobalert.com/articles/mppsc-mining-inspector-recruitment-2026-3095412",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_07ba414ae76c14aff196",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "OSSC Recruitment 2026 – Apply Online for 128 Junior Executive Assistant Posts",
-      "url": "https://www.freejobalert.com/articles/ossc-recruitment-2026-junior-executive-assistant-3095410",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_d955e5e34fe495db903b",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "Lucknow University Research Assistant Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/lucknow-university-research-assistant-ra-recruitment-2026-3095408",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_55e834772ce47982e973",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/mppsc-assistant-registrar-recruitment-2026-3095406",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_7abceb69255826153abf",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "HBCH&RC Technician - IT Recruitment 2026 – Walkin",
-      "url": "https://www.freejobalert.com/articles/hbch-rc-technician-it-recruitment-2026-3095404",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_031327d9112a7fb1febb",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "HBCH&RC Recruitment 2026 – Walkin for 62 Pharmacist, Medical Officer and More Posts",
-      "url": "https://www.freejobalert.com/articles/hbch-rc-recruitment-2026-pharmacist-medical-officer-3095402",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_ad27e4075a254b280cb3",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "LUVAS Veterinary and Livestock Development Assistant Recruitment 2026 – Apply Offline",
-      "url": "https://www.freejobalert.com/articles/luvas-veterinary-and-livestock-development-assistant-recruitment-2026-3095400",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_8b1bfa60852c5d807ac1",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "SJHIFM Recruitment 2026 – Apply Online for 9 State Programme Officer, Team Lead Posts",
-      "url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2026-state-programme-officer-team-lead-3095398",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
-    },
-    {
-      "id": "alt_238235a6fdefa61ca92d",
-      "sourceId": "src-fja",
-      "sourceName": "FreeJobAlert RSS Feed",
-      "title": "WBPRB Constable Recruitment 2026 – Apply Online",
-      "url": "https://www.freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396",
-      "detectedAt": "2026-12-30T18:53:35.328Z"
     }
   ]
 }

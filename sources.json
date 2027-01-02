@@ -13,8 +13,8 @@
       "2028"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
-    "lastStatus": "OK — 3108 scanned, 15 new"
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
+    "lastStatus": "Skipped (HTTP 403)"
   },
   {
     "id": "src-fja",
@@ -23,7 +23,7 @@
     "category": "RSS Feed",
     "keywords": [],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "OK — 100 scanned, 15 new"
   },
   {
@@ -43,7 +43,7 @@
       "ras"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "Skipped (fetch failed)"
   },
   {
@@ -63,7 +63,7 @@
       "vdo"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "Skipped (fetch failed)"
   },
   {
@@ -82,7 +82,7 @@
       "exam"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "Skipped (fetch failed)"
   },
   {
@@ -100,7 +100,7 @@
       "recruitment"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "Skipped (fetch failed)"
   },
   {
@@ -117,7 +117,7 @@
       "notification"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "Skipped (fetch failed)"
   },
   {
@@ -132,7 +132,7 @@
       "advt"
     ],
     "active": true,
-    "lastCheckedAt": "2027-01-01T19:38:35.121Z",
+    "lastCheckedAt": "2027-01-02T01:00:18.282Z",
     "lastStatus": "OK — 1 scanned, 0 new"
   }
 ]
